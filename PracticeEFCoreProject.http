@@ -1,0 +1,6 @@
+@PlantTracker_HostAddress = http://localhost:5232
+
+GET {{PlantTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
